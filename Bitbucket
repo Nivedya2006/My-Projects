@@ -1,0 +1,16 @@
+bash
+git config--global user.name"Your Name"
+git config--global user.email"your_email@example.com"
+bash
+git config--list
+bash
+mkdir MyProject
+cd MyProject
+bash
+git init
+bash
+echo"#My First Git Project">README.md
+bash
+git add README.md
+bash
+git commit -m "Initial Commit"
